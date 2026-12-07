@@ -1,0 +1,33 @@
+const people = [
+  ["Tom", "Hanks"],
+  ["Meryl", "Streep"],
+  ["Leonardo", "DiCaprio"],
+  ["Scarlett", "Johansson"],
+  ["Denzel", "Washington"],
+  ["Jennifer", "Lawrence"],
+  ["Brad", "Pitt"],
+  ["Angelina", "Jolie"],
+  ["Will", "Smith"],
+  ["Julia", "Roberts"],
+  ["Morgan", "Freeman"],
+  ["Emma", "Stone"],
+  ["Robert", "Downey"],
+  ["Natalie", "Portman"],
+  ["Keanu", "Reeves"],
+  ["Cate", "Blanchett"],
+  ["Samuel", "Jackson"],
+  ["Anne", "Hathaway"],
+  ["Matt", "Damon"],
+  ["Sandra", "Bullock"],
+  ["Chris", "Hemsworth"],
+  ["Zendaya", "Coleman"],
+  ["Ryan", "Gosling"],
+  ["Margot", "Robbie"],
+];
+
+export const sampleContacts = people.map(([firstName, lastName]) => ({
+  id: `${firstName}-${lastName}`.toLowerCase(),
+  firstName,
+  lastName,
+  email: `${firstName}.${lastName}@example.com`.toLowerCase(),
+}));
